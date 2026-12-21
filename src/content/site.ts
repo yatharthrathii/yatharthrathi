@@ -65,20 +65,7 @@ export const employers: Employer[] = [
     roles: [
       {
         title: "Associate Software Engineer",
-        kind: "Full-time",
-        start: "2026-11",
-        badge: "Intern to full-time",
-        groups: [
-          {
-            points: ["Joined full-time after a seven-month internship, continuing on the same booking platforms."],
-          },
-        ],
-      },
-      {
-        title: "Software Engineer Intern",
-        kind: "Internship",
         start: "2026-04",
-        end: "2026-10",
         groups: [
           {
             heading: "Consumer flight & hotel booking platform",
